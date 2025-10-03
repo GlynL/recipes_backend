@@ -1,0 +1,6 @@
+@Recipe_HostAddress = http://localhost:5222
+
+GET {{Recipe_HostAddress}}/api/recipes/
+Accept: application/json
+
+###
